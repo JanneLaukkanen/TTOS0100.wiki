@@ -10,4 +10,4 @@ Tämä on harjoitustyön etusivu
 
 * JanneLaukkanen
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](https://github.com/JanneLaukkanen/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely)
