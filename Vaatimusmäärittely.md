@@ -68,6 +68,8 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 [Profiili1](https://github.com/JanneLaukkanen/TTOS0100/wiki/Profiili1)
 
+[Profiili2](https://github.com/JanneLaukkanen/TTOS0100/wiki/Profiili2)
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
