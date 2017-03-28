@@ -1,23 +1,15 @@
-# Profiili X
+# Paperitehtaan pomo
 
-Keksi näitä lisää!
+![](http://www.etv.co.za/sites/www.etv.co.za/files/styles/large/public/Bob-the-builder.jpg?itok=9H0jSZpV)
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
-
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
-
+  * Pasi Paperi
+  * Pasi on 57-vuotias paperitehtaan pomo.
+  * Pasi ei pidä ideasta digitalisoida opinnäytetöitä sillä se tietäisi laskua heidän yrityksen tuotoissa kun enää ei tarvittaisi paperia niihin 100 sivuisiin opinnäytetöihin.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Uhka palvelulle
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Osaa paperikoneen käytön kuin omat taskunsa. Ei varsinaista merkitystä arviointi-palvelulle.
