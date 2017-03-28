@@ -1,23 +1,15 @@
-# Profiili X
+# Työnantaja
 
-Keksi näitä lisää!
+![](http://pngimg.com/uploads/businessman/businessman_PNG6583.png)
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
-
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
-
+  * Riku Rikas
+  * Riku on 32-vuotias elintarvike yrityksen johtaja. 
+  * Riku on tilannut opinnäytetyön opiskelijalta hänen yritykselleen.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Opinnäytetyön tilaaja/palvelun käyttäjä
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Osaa käyttää tietokonetta ja älypuhelinta normaalin toiminnoin, vaikeasti ymmärrettävät asiat eivät onnistu ilman apua.
