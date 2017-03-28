@@ -36,13 +36,11 @@ Janne Laukkanen, ensimmäisen vuoden tieto- ja viestintätekniikan opiskelija.
 
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Asiakastarina opiskelijan näkökulmasta.
+
+Opiskelija on päässyt opinnoissaan siihen pisteeseen että on aika alkaa työstämään opinnäytetyötä. Hän löytää toimeksiantajan ja aiheen opinnäytetyölle. Opiskelija esittää opinnäytetyön aiheen koulutusvastaavalle. Tämän jälkeen opiskelija tekee suunnitelman opinnäytetyön etenemisestä ja laittaa sen saataville opinnäytetyöarviointi-palveluun jossa koulutusvastaava ja ohjaava opettaja hyväksyvät sen. Opiskelija ryhtyy työstämään opinnäytetyötään.
+
+Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville arviointi-palveluun. Itsearvioinnin opiskelija pystyy täyttämään palvelussa heti ja kaikki muut arvioijat (työnantaja, KV, ohjaaja ja vertainen) saavat ilmoituksen sähköpostiin siitä että kyseisen opiskelijan opinnäytetyö on valmis arvioitavaksi. Opiskelija näkee arvioinnit palvelusta kun arvioinnit ovat valmiit.
 
 ## Profiilikuvaukset (Profile descriptions)
 
