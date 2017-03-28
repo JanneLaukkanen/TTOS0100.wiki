@@ -62,7 +62,7 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 ## Asiakaspolku (Customer Journey)
 
-![](http://imgur.com/a/iNkrv)
+![](http://i.imgur.com/a/iNkrv)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
