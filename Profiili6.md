@@ -1,23 +1,15 @@
-# Profiili X
+# Opinnäytetyön ohjaaja
 
-Keksi näitä lisää!
+![](http://cdn.toonvectors.com/images/89/36909/toonvectors-36909-140.jpg)
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
-
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
-
+  * Virpi Vuolio
+  * Virpi on 36-vuotias opettaja. 
+  * Virpi on yksi Villen opinnäytetyön ohjaajista.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Palvelun käyttäjä
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Osaa perusteet tietotekniikan käytöstä, omistaa kannettavan tietokoneen ja tabletin.
