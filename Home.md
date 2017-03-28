@@ -2,7 +2,7 @@ TTOS0100 Kurssin harjoitustyö HT0
 
 Tämä on harjoitustyön etusivu
 
-# XXXX-palvelun vaatimusmäärittely
+# Opinnäytetyön arviointi-palvelun vaatimusmäärittely
 
 ![](http://www02.oph.fi/etalukio/kuvataide/kurssi1/kuvat/kuva17_1.jpg)
 
