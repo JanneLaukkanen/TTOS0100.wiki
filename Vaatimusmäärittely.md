@@ -44,11 +44,17 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 ## Profiilikuvaukset (Profile descriptions)
 
-
-
 [Profiili1](https://github.com/JanneLaukkanen/TTOS0100/wiki/Profiili1)
 
 [Profiili2](https://github.com/JanneLaukkanen/TTOS0100/wiki/Profiili2)
+
+[Profiili3](https://github.com/JanneLaukkanen/TTOS0100/wiki/Profiili3)
+
+[Profiili4](https://github.com/JanneLaukkanen/TTOS0100/wiki/Profiili4)
+
+[Profiili5](https://github.com/JanneLaukkanen/TTOS0100/wiki/Profiili5)
+
+[Profiili6](https://github.com/JanneLaukkanen/TTOS0100/wiki/Profiili6)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
