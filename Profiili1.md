@@ -1,20 +1,15 @@
-# Työnantaja
+# Opiskelija
 
-Keksi näitä lisää!
+![](http://www.clipartbest.com/cliparts/nTX/K6E/nTXK6EETB.png)
 
-![]()
-
-  * Karo Saharinen
-  * Tieto- ja viestintätekniikan opettajana Jyväskylän ammattikorkeakoulussa.
-  * 
-
-  * Arvo: Uskalikot, vaikuttajat
-
+  * Ville Valo
+  * Tieto- ja viestintätekniikan opiskelija.
+  * Ville on viimeisen vuoden opiskelija ja hänellä on jäljellä vain opinnäytetyön teko.
 
 ### Ryhmä/segmentti:
 
-Tehtävän antaja
+Asiakas/palvelun käyttäjä.
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet.
+Ville on kokenut tekniikan käyttäjä eikä hänellä ole rajoittavia tekijöitä sen suhteen.
