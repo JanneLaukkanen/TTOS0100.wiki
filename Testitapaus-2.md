@@ -1,4 +1,4 @@
-## Testitapaus 2
+## Testitapaus 2 Opinnäytetyön lisääminen
 
 * Testitapauksen suunnittelija : Janne
 * Testitapauksen hyväksyjä : Janne
@@ -10,33 +10,35 @@
 
 ## Testin kuvaus
 
-* abc
+* Testissä tarkoituksena nähdä että opinnäytetyö oikeasti tallentuu palvelimelle ja kyseiset arvioijat saavat ilmoituksen siitä
 
 ## Testin tavoite
 
-* abc
+* Opinnäytetyö tallentuu palvelun tietokantaan ja sitä pystytään lukemaan ja arvioimaan
 
 ## Linkit
 
-* Vaatimus:
-* Käyttötapaus:
-* Ominaisuus:
+* Vaatimus: REQ003 Opinnäytetyön lisääminen
+* Käyttötapaus: [Linkki käyttötapaukseen](https://github.com/JanneLaukkanen/TTOS0100/wiki/Käyttötapaus-2---Lisääminen)
+* Ominaisuus: [Linkki ominaisuuteen](https://github.com/JanneLaukkanen/TTOS0100/wiki/Ominaisuus---Opinnäytetyön-Lisääminen)
 
 ## Alkutilanne
 
-* abc
+* Oppilas kirjautunut palveluun ja on "Lisää Opinnäytetyö" valikossa
 
 ## Testiaskeleet
 
 | Testiaskel | Odotettu tulos |
 |:-:|:-:|
-| 1. |   |
-| 1. |   |
-| 1. |   |
+| 1. Valitse työ koneeltasi | Työsi nimi ilmestyy laatikkoon |
+| 2. Lisää arvioijat listaan | arvioijien spostit ilmestyvät laatikkoon |
+| 3. Paina "Lisää opinnäytetyö" napista | Pääset seuraavaan ikkunaan joke kertoo että lisääminen onnistui |
+| 4. Varmista että arvioijat saivat ilmoituksen | Arvioijat saivat ilmoituksen spostiin |
+| 5. varmista että pystyt lukemaan ja arvioimaan työn | Pystyt lukemaan opparin ja arvioimaan sen |
 
 ## Testin lopputilanne
 
-* abc
+* Arvioijat saivat ilmoituksen ja opparia pystyy lukemaan palvelusta
 
 ## Testin tulos
 
