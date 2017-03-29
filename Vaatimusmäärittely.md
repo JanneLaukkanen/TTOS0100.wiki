@@ -73,8 +73,7 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 [Käyttötapaus 1 - Työn Arviointi](https://github.com/JanneLaukkanen/TTOS0100/wiki/Käyttötapaus-1---Arviointi)
 
-[Käyttötapaus 2 - Työn Lisääminen]()
-
+[Käyttötapaus 2 - Työn Lisääminen](https://github.com/JanneLaukkanen/TTOS0100/wiki/Käyttötapaus-2---Lisääminen)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
