@@ -123,8 +123,8 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 | Ominaisuus | Prioriteetti |
 |:-:|:-:|
 | [Opinnäytetyön lisääminen](https://github.com/JanneLaukkanen/TTOS0100/wiki/Ominaisuus---Opinnäytetyön-Lisääminen) | Korkea |
-| [Salasanan vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea|
-| [Opinnäytetyön arviointi](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea |
+| [Salasanan vaihto](https://github.com/JanneLaukkanen/TTOS0100/wiki/Ominaisuus-Salasanan-vaihto) | Korkea |
+| [Opinnäytetyön arviointi](https://github.com/JanneLaukkanen/TTOS0100/wiki/Ominaisuus-Opinnäytetyön-arviointi) | Korkea |
 
 
 # Testauksen vaatimukset (Testing requirements)
