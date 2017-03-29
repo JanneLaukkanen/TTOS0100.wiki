@@ -13,4 +13,4 @@ Ominaisuudella pystytään arvioimaan opinnäytetyö nopeasti ja vaivattomasti
 
 ### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
-![Mockup]()
+![](http://i.imgur.com/N9B3FBa.jpg)
