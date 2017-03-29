@@ -127,17 +127,19 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 | [Opinnäytetyön arviointi](https://github.com/JanneLaukkanen/TTOS0100/wiki/Ominaisuus-Opinnäytetyön-arviointi) | Korkea |
 
 
-# Testauksen vaatimukset (Testing requirements)
+## Testitapaukset 
 
-### Testattavuus
+[Testitapaus 1]()
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+[Testitapaus 2]()
+
+[Testitapaus 3]()
+
+[Testitapaus 4]()
+
+[Testitapaus 5]()
+
+
 
 
 
