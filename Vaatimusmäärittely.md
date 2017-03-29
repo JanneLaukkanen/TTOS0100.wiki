@@ -71,7 +71,7 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-[Käyttötapaus 1 - Työn Arviointi]()
+[Käyttötapaus 1 - Työn Arviointi](https://github.com/JanneLaukkanen/TTOS0100/wiki/Käyttötapaus-1---Arviointi)
 
 [Käyttötapaus 2 - Työn Lisääminen]()
 
