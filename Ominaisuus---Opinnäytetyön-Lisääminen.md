@@ -9,7 +9,7 @@ Ominaisuudella saadaan lisättyä oppilaan opinnäytetyö palvelun tietokantaan 
 
 ### Ominaisuuteen liittyvä käyttötapaus
 
-* [Käyttötapaus]()
+* [Käyttötapaus](https://github.com/JanneLaukkanen/TTOS0100/wiki/Käyttötapaus-2---Lisääminen)
 
 ### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
