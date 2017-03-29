@@ -64,6 +64,10 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 ![](http://i.imgur.com/twvYpRz.png)
 
+## Tarttumapinta kuva (Touchpoint diagram)
+
+![](http://i.imgur.com/UpU3lHt.png)
+
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
