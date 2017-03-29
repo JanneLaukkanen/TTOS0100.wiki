@@ -129,15 +129,15 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 ## Testitapaukset 
 
-[Testitapaus 1](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-1)
+[Testitapaus 1](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-1-Unohtunut-salasana)
 
-[Testitapaus 2](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-2)
+[Testitapaus 2](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-2-lisääminen)
 
-[Testitapaus 3](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-3)
+[Testitapaus 3](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-3-Arviointi)
 
-[Testitapaus 4](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-4)
+[Testitapaus 4](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-4-Opparin-tulostus)
 
-[Testitapaus 5](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-5)
+[Testitapaus 5](https://github.com/JanneLaukkanen/TTOS0100/wiki/Testitapaus-5-Palvelun-kaatuminen)
 
 
 
