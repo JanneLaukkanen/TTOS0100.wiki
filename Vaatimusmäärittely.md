@@ -71,8 +71,9 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+[Käyttötapaus 1 - Työn Arviointi]()
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+[Käyttötapaus 2 - Työn Lisääminen]()
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
