@@ -12,10 +12,7 @@
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
-* [Lähteet]()
 
 ## Johdatus
 
@@ -123,9 +120,9 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 | Ominaisuus | Prioriteetti |
 |:-:|:-:|
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea|
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea |
+| [Opinnäytetyön lisääminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea |
+| [Salasanan vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea|
+| [Opinnäytetyön arviointi](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | Korkea |
 
 
 # Testauksen vaatimukset (Testing requirements)
