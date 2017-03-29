@@ -1,4 +1,4 @@
-## Testitapaus 5
+## Testitapaus 5 Palvelun kaatuminen
 
 * Testitapauksen suunnittelija : Janne
 * Testitapauksen hyväksyjä : Janne
@@ -10,33 +10,31 @@
 
 ## Testin kuvaus
 
-* abc
+* Palvelun kaatumis testi
 
 ## Testin tavoite
 
-* abc
+* Palvelu pyörii sujuvasti vaikka olisikin 100 käyttäjää kerralla
 
 ## Linkit
 
-* Vaatimus:
-* Käyttötapaus:
-* Ominaisuus:
+* Vaatimus: REQP002 - Palvelu ei saa kaatua 100 samanaikaisen käyttäjän kuormituksesta
 
 ## Alkutilanne
 
-* abc
+* Aloittaa kirjautumisruudusta
 
 ## Testiaskeleet
 
 | Testiaskel | Odotettu tulos |
 |:-:|:-:|
-| 1. |   |
-| 1. |   |
-| 1. |   |
+| 1. kirjautuu 100 käyttäjällä samanaikaisesti | Palvelun pitäisi pyöriä sujuvasti |
+| 2. lukee oppareita 100 käyttäjällä samanaikaisesti | Palvelun pitäisi pyöriä sujuvasti |
+| 3. kokeilee edellä olevia testejä isommalla kuormituksella | Seuraa missä kohtaa palvelu alkaa tökkimään |
 
 ## Testin lopputilanne
 
-* abc
+* 100 saman aikaisen käyttäjän kanssa palvelu toimii sujuvasti
 
 ## Testin tulos
 
