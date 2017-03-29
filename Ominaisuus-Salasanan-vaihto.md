@@ -13,4 +13,4 @@ Ominaisuudella saadaan vaihdettua käyttäjän salasanaa jos hän on unohtanut s
 
 ### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
-![Mockup]()
+![](http://i.imgur.com/MuejNUK.jpg)
