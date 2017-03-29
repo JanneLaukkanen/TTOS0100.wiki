@@ -116,6 +116,8 @@ Kun opiskelija on saanut opinnäytetyön valmiiksi, hän laittaa sen saataville 
 
 [Mockup proto](https://www.fluidui.com/editor/live/preview/p_THPWWqiudu77ZlA8eLUQAROCKuu5ctt7.1490757191817)
 
+![](http://i.imgur.com/TSuXIN6.jpg)
+
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 | Ominaisuus | Prioriteetti |
