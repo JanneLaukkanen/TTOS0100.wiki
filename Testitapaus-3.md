@@ -1,4 +1,4 @@
-## Testitapaus 3
+## Testitapaus 3 Opparin arviointi
 
 * Testitapauksen suunnittelija : Janne
 * Testitapauksen hyväksyjä : Janne
@@ -10,33 +10,32 @@
 
 ## Testin kuvaus
 
-* abc
+* Opparia pystyy arvioimaan ja arvioinnin pystyy tallentamaan
 
 ## Testin tavoite
 
-* abc
+* Testata että arviointi sujuu niinkuin pitääkin ja tulokset tallentuvat palvelulle
 
 ## Linkit
 
-* Vaatimus:
-* Käyttötapaus:
-* Ominaisuus:
+* Käyttötapaus: [Linkki Käyttötapaukseen](https://github.com/JanneLaukkanen/TTOS0100/wiki/Käyttötapaus-1---Arviointi)
+* Ominaisuus: [Linkki Ominaisuuteen](https://github.com/JanneLaukkanen/TTOS0100/wiki/Ominaisuus-Opinnäytetyön-arviointi)
 
 ## Alkutilanne
 
-* abc
+* Käyttäjä on arviointi lomakkeella ja valmis hyväksymään arvioinnin
 
 ## Testiaskeleet
 
 | Testiaskel | Odotettu tulos |
 |:-:|:-:|
-| 1. |   |
-| 1. |   |
-| 1. |   |
+| 1. Paina "Hyväksy arviointi" nappia | Tulee uusi ikkuna joka kertoo että arviointi onnistui |
+| 2. Mene avoimiin opinnäytetyö valikkoon |  |
+| 3. Vasemmassa laatikko näkyy arvioimasi opparit | Äskettäin arvioimasi oppari pitäisi näkyä laatikossa ja voit tarkastella valintojasi |
 
 ## Testin lopputilanne
 
-* abc
+* Vasemmassa laatikossa näkyy äsken arvioimasi oppari ja sen tulokset
 
 ## Testin tulos
 
