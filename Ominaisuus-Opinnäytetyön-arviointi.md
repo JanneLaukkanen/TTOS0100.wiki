@@ -9,7 +9,7 @@ Ominaisuudella pystytään arvioimaan opinnäytetyö nopeasti ja vaivattomasti
 
 ### Ominaisuuteen liittyvä käyttötapaus
 
-* [Käyttötapaus]()
+* [Käyttötapaus](https://github.com/JanneLaukkanen/TTOS0100/wiki/Käyttötapaus-1---Arviointi)
 
 ### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
