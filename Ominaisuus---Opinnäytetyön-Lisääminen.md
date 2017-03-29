@@ -13,4 +13,4 @@ Ominaisuudella saadaan lisättyä oppilaan opinnäytetyö palvelun tietokantaan 
 
 ### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
-![Mockup]()
+![](http://i.imgur.com/pMTOnhv.jpg)
